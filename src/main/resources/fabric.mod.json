@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "lernen",
+	"version": "${version}",
+	"name": "Lernen",
+	"description": "This is a the mod where i learn modding",
+	"authors": [
+		"TheAterial"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/lernen/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.theaterial.lernen.Lernen"
+		],
+		"fabric-datagen": [
+			"com.theaterial.lernen.LernenDataGenerator"
+		],
+		"client": [
+			"com.theaterial.lernen.LernenModCLient"
+		]
+	},
+	"mixins": [
+		"lernen.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
