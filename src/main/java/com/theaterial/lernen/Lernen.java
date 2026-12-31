@@ -6,7 +6,7 @@ import net.minecraft.util.Identifier;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-
+//comment
 public class Lernen implements ModInitializer {
 	public static final String MOD_ID = "lernen";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
